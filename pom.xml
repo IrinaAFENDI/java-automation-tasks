@@ -21,5 +21,30 @@
       <version>5.12.2</version>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.29.0</version>
+    </dependency>
+    <!-- SLF4J API (обычно уже есть, но явное указание не помешает) -->
+    <dependency>
+      <groupId>org.slf4j</groupId>
+      <artifactId>slf4j-api</artifactId>
+      <version>2.0.16</version> <!-- Можно взять самую свежую версию -->
+    </dependency>
+
+    <!-- Logback Classic - та самая "система оповещения" -->
+    <dependency>
+      <groupId>ch.qos.logback</groupId>
+      <artifactId>logback-classic</artifactId>
+      <version>1.5.16</version> <!-- Версия должна сочетаться с slf4j-api -->
+      <scope>test</scope> <!-- Для тестов самое то -->
+    </dependency>
+    <dependency>
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>5.6.2</version>
+      <scope>test</scope>
+    </dependency>
   </dependencies>
 </project>

@@ -1,21 +1,34 @@
 package com.example;
 
 import org.junit.jupiter.api.Test;
+
+
+
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
-
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 /**
  * Unit test for simple App.
  */
 public class SecondMaxFinderTest
 {
+    private static final Logger log = LoggerFactory.getLogger(SecondMaxFinderTest.class);
     @Test
     public void regularCase(){
-
+        log.info("Запускаем тест regularCase");
         int[] input = {5,3,8,1,9,2};
+        log.debug("Входные данные: {}", input);
         int expected = 8;
+
         int actual = SecondMaxFinder.findSecondMax(input);
+
+        log.info("Ожидали: {}, Получили: {}", expected, actual);
+
         assertEquals(expected, actual);
+
+        log.info("Тест regularCase успешно завершен");
 
     }
     @Test
